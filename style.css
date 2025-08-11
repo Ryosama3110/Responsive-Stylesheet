@@ -1,0 +1,66 @@
+/* =====================
+   Mobile View (mặc định)
+   ===================== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  text-align: center;
+}
+
+.card {
+  width: 90%;
+  margin: 10px auto;
+  background: #f2f2f2;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card h2 {
+  margin: 10px 0;
+  color: #333;
+}
+
+.card p {
+  padding: 0 15px 15px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4em;
+}
+
+/* =====================
+   Tablet View ≥ 772px
+   ===================== */
+@media screen and (min-width: 772px) {
+  .card {
+    display: inline-block; /* cho phép div nằm cạnh nhau */
+    width: 45vw;           /* chiếm 45% chiều rộng viewport */
+    margin: 10px;
+    vertical-align: top;
+  }
+
+  .card img {
+    max-height: 30vh; /* ảnh cao tối đa 30% chiều cao viewport */
+    height: auto;
+  }
+}
+
+/* =====================
+   Large Screen View ≥ 998px
+   ===================== */
+@media screen and (min-width: 998px) {
+  .card {
+    width: 30vw; /* mỗi div chiếm 30% chiều rộng viewport */
+  }
+}
